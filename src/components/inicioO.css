@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #B2A6C8;
+}
+
+header {
+    display: flex;
+    background-color: #1f0452;
+    padding: 35px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.barra-superior {
+    display: flex;
+    align-items: center;
+}
+
+#pesquisa {
+    background: #B2A6C8;
+    padding: 20px;
+    margin-left: 20px;
+    width: 400px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}
+
+header strong {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.container {
+    display: flex;
+    margin-left: 150px;
+    margin-top: 100px;
+    flex-wrap: wrap; 
+}
+
+
+.item {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    text-align: center;
+    margin: 10px;
+}
+
+.item strong {
+    font-size: 20px;
+    color: white;
+}
+.text-box {
+    background: #8371a4;
+    padding: 30px;
+    margin-left: 50px auto;
+    width: 45%; 
+    color: white;
+    border-radius: 10px;
+}
+
+.text-box h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.text-box h2 {
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+
+.text-box p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.botao{
+    background: #1f0452;    
+    margin-left: 85%;
+    margin-bottom: 10%;
+    padding: 1%;
+    width: 13%;
+    border-radius: 50px;
+    color: white;
+    font-size: large;
+}

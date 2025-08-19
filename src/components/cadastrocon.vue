@@ -50,19 +50,4 @@ p {
   margin-bottom: 30px;
 }
 
-/* button {
-  padding: 10px 20px;
-  font-size: 16px;
-  background-color:  #25013e; 
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: background 0.2s ease-in-out;
-}
-
-button:hover {
-  background-color: #380063;
-    border-color: #ffffff;
-} */
 </style>

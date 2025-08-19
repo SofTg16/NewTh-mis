@@ -58,7 +58,7 @@ export default {
 
         setTimeout(() => {
           this.messages.push({
-            text: 'da idea xupa',
+            text: 'Irei buscar ajuda de imediato.',
             from: 'bot',
           });
         }, 500);
@@ -85,7 +85,7 @@ export default {
 }
 
 .bg-dark-purple {
-  background-color: #30264a;
+  background-color: #30264a !important;
 }
 
 .chat {

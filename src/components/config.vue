@@ -1,6 +1,5 @@
 <template>
   <div>
-    <!-- Header -->
     <header class="bg-dark-purple text-white d-flex align-items-center">
       <i class="fas fa-cog me-2"></i>
       <strong>Seu perfil</strong>
@@ -46,7 +45,6 @@
 </template>
 
 <script setup>
-// Nada necessário por enquanto
 </script>
 
 <style scoped>

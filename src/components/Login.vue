@@ -1,137 +1,69 @@
 <template>
-  <main class="main-container">
-    <form @submit.prevent="dados">
-      <div class="login-box">
-        <strong class="title">Login</strong>
-        <p class="subtitle">Digite seus dados de acesso abaixo.</p>
-        <div class="form-group">
-          <input type="text" placeholder="CPF*" class="form-input" v-model="cpf" />
-          <input type="password" placeholder="Senha*" class="form-input" v-model="senha" />
-        </div>
-        <a class="link-forgot" href="#">Esqueceu sua senha?</a>
-        <button type="submit" class="btn w-100 rounded-pill" style="background-color: #2d004d;">
-          LOGIN
-        </button>
-        <p class="link-register">
-          Novo aqui? <a href="#" @click.prevent="irParaCadastro">Cadastre-se</a>
-        </p>
-      </div>
+  <div class="container">
+    <form>
+      <h2>Login</h2>
+        <label for="email" class="form-label">Digite seus dados de acesso abaixo.</label>
+        <input type="text" placeholder="CPF*">
+        <input type="text" placeholder="Senha*">
+        <a href="#">Esqueceu sua senha? </a>
+        <router-link to="Chat">
+          <button>LOGIN</button >
+        </router-link>
+      <span>Novo aqui? <a href="#">Cadastre-se</a></span>
     </form>
-  </main>
+  </div>
 </template>
 
 <script>
 export default {
-  data() {
-    return {
-      nome: '',
-      nomeSalvo: '',
-      cpf: '',
-      senha: ''
-    };
-  },
-  mounted() {
-    const nomeStorage = localStorage.getItem('nome');
-    if (nomeStorage) {
-      this.nomeSalvo = nomeStorage;
-    }
-  },
-  methods: {
-    salvarLogin() {
-      localStorage.setItem('cpf', this.cpf);
-    },
-    dados() {
-      if (this.cpf.trim() === '' || this.senha.trim() === '') {
-        alert('Por favor, preencha o CPF e a Senha.');
-        return;
-      }
-
-      const salvar = confirm('Deseja salvar esse login?');
-      if (salvar) {
-        this.salvarLogin();
-      }
-
-      console.log('CPF:', this.cpf);
-      console.log('Senha:', this.senha);
-
-      this.$router.push('/cadastrocon');
-    },
-    irParaCadastro() {
-      this.$router.push('/Cadastro');
-    }
-  }
-};
+  name: 'Login'
+}
 </script>
 
 <style>
-body {
-  background-color: #2d004d !important;
-}
-
-.main-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-}
-
-.login-box {
-  background-color: #6d4b93;
-  border: 2px solid #b38acd;
-  border-radius: 25px;
-  padding: 40px;
-  width: 600px;
+* {
   text-align: left;
   color: white;
 }
-
-.title {
-  font-size: 32px;
-  font-weight: bold;
-  margin-bottom: 10px;
+body {  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url('@/assets/TelaLogin.png');
+}
+.container{
+  background-color: #896fb1 !important ;
+  margin-left: 205% !important;
+  height: 62vb;
+  max-width: none !important;
 }
 
-.subtitle {
-  font-size: 16px;
-  margin-bottom: 30px;
-}
+input{
+  background-color: #896fb1 !important ;
+  font-style: italic;
 
-.form-group {
+}
+a{
+  color: white;
+  font-style: italic; 
+}
+span{
+  font-style: italic;
+}
+button {
   display: flex;
-  flex-direction: column;
-  gap: 15px;
+  align-items: center;   
+  border: none;
+  border-radius: 50px;     
+  width: 110px;                
+  height: 40px;               
+  background: #2f1f4a;
+  margin: 15px;
+  font-size: 16px;              
+  font-weight: bold;            
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 25px;          
+  color: white;    
 }
 
-.form-input {
-  padding: 12px;
-  border: 1px solid white;
-  border-radius: 25px;
-  background-color: #6d4b93;
-  color: white;
-}
-
-.form-input::placeholder {
-  color: #ddd;
-}
-
-.link-forgot {
-  display: inline-block;
-  margin-top: 10px;
-  margin-bottom: 20px;
-  font-size: 14px;
-  color: #d0b4f1;
-  text-decoration: underline;
-}
-
-.link-register {
-  font-size: 14px;
-  color: white;
-}
-
-.link-register a {
-  font-weight: bold;
-  color: white;
-  text-decoration: underline;
-  cursor: pointer;
-}
 </style>

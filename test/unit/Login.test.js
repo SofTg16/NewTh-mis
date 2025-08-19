@@ -1,5 +1,6 @@
-import { mount } from '@vue/test-utils'
-import Login from '@/components/Login.vue'
+const { mount } = require('@vue/test-utils')
+const Login = require('@/components/Login.vue');
+
 
 describe('Login.vue', () => {
   beforeEach(() => {
